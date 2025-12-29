@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+torch
+torchvision
+transformers
+sentencepiece
+accelerate
+protobuf
+ftfy
+regex
+tqdm
+opencv-python
+pillow
+python-dotenv
